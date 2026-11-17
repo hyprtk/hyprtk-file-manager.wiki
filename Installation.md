@@ -1,6 +1,6 @@
 # Installation
 
-This page applies to hyprtk-file-manager 1.6.1. The same instructions ship in
+This page applies to hyprtk-file-manager 1.8.7. The same instructions ship in
 the repository's `INSTALL.md`.
 
 ## Requirements
