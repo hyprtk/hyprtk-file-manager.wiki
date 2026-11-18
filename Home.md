@@ -1,3 +1,5 @@
+<p align="center"><img src="hyprtk-banner.png" alt="hyprtk-file-manager — part of the hyprtk suite" width="100%" /></p>
+
 # hyprtk-file-manager
 
 A fast, keyboard-first file manager for the hyprtk desktop: Qt 6 QML
@@ -5,7 +7,7 @@ A fast, keyboard-first file manager for the hyprtk desktop: Qt 6 QML
 with the power of Dolphin and Yazi one shortcut away. It follows the suite's
 live pywal theme and ships as the default `Super+F` / `inode/directory` handler.
 
-**Current version: 1.8.7** · GPL-3.0 · [Source](https://github.com/hyprtk/hyprtk-file-manager)
+**Current version: 1.8.11** · GPL-3.0 · [Source](https://github.com/hyprtk/hyprtk-file-manager)
 
 ## Highlights
 
